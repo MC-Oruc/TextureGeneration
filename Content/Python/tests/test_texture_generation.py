@@ -196,8 +196,6 @@ class WetNeutralSurfaceDefaultsTests(unittest.TestCase):
             self.assertEqual((output.width, output.height), (4, 4))
             payload = bytes(expected[output.asset_name]) * 16
             self.assertEqual(output.rgba8, payload)
-            self.assertEqual(output.rgba8[:4], payload[:4])
-            self.assertEqual(output.rgba8[-4:], payload[-4:])
 
         base, normal, orm = outputs
         self.assertTrue(base.texture_settings["srgb"])
